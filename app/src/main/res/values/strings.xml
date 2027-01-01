@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Note8 BT 리모컨</string>
+    <string name="status_idle">대기 중 — PC를 선택해 연결하세요</string>
+    <string name="touchpad_hint">터치패드 (1손가락 이동 · 탭 클릭 · 2손가락 스크롤)</string>
+    <string name="hint_text_input">PC로 전송할 영문/숫자 텍스트 입력</string>
+    <string name="hint_token">보안 토큰 (선택, PC 서버와 동일)</string>
+    <string name="hint_custom_cmd">허용된 사용자 지정 키 (예: open_notepad)</string>
+</resources>

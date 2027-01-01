@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_surface">#121316</color>
+    <color name="bg_card">#1D1F24</color>
+    <color name="bg_touchpad">#252830</color>
+    <color name="accent_blue">#4C8DFF</color>
+    <color name="accent_green">#2BC48A</color>
+    <color name="accent_warn">#F5A623</color>
+    <color name="text_primary">#F2F4F8</color>
+    <color name="text_secondary">#9AA2B1</color>
+    <color name="divider">#2E323C</color>
+</resources>

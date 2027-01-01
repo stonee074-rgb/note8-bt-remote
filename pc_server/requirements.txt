@@ -1,0 +1,3 @@
+# Windows 10/11 및 Linux: Python 3.9+ 기본 socket.AF_BLUETOOTH 사용 (추가 패키지 불필요)
+# macOS 또는 COM 시리얼 포트 대체 사용 시에만 아래 패키지 설치:
+pyserial>=3.5
